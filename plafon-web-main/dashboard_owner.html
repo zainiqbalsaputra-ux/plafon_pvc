@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Owner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <div class="nav-right">
+      <button onclick="window.location.href='owner_history.html'">📜 Riwayat Stok</button>
+      <button onclick="window.location.href='owner_admin.html'">👥 Daftar Admin</button>
+    </div>
+
+    <h1>👑 Dashboard Owner</h1>
+    <p>Selamat datang, <span id="username"></span>!</p>
+
+    <h2>📦 Data Barang</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Barang</th>
+          <th>Kode Barang</th>
+          <th>Stok</th>
+        </tr>
+      </thead>
+      <tbody id="tabelBody"></tbody>
+    </table>
+
+    <p><strong>Total Stok:</strong> <span id="totalStok">0</span></p>
+
+    <button onclick="logout()" class="logout-btn">Logout</button>
+  </div>
+
+  <script src="script_owner.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <div class="nav-right">
+      <button onclick="window.location.href='admin_history.html'">📜 Riwayat Stok</button>
+    </div>
+
+    <h1>👨‍🔧 Dashboard Admin</h1>
+    <p>Halo, <span id="username"></span>!</p>
+
+    <div class="form-barang">
+      <input type="text" id="namaBarang" placeholder="Nama Barang">
+      <input type="text" id="kodeBarang" placeholder="Kode Barang">
+      <input type="number" id="jumlahStok" placeholder="Jumlah (+masuk / -keluar)">
+      <button id="btnTambah">Simpan</button>
+    </div>
+
+    <h2>📦 Data Barang</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Barang</th>
+          <th>Kode Barang</th>
+          <th>Stok</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="tabelBody"></tbody>
+    </table>
+
+    <button onclick="logout()" class="logout-btn">Logout</button>
+  </div>
+
+  <script src="script_admin.js"></script>
+</body>
+</html>

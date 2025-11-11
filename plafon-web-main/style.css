@@ -1,0 +1,297 @@
+/* =========================================
+   STYLE UTAMA DIGITALISASI TOKO PLAFON PVC
+   ========================================= */
+
+/* ==== STYLE UMUM ==== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f7f8fa;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #333;
+  margin-top: 20px;
+}
+
+h3 {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* ==== LOGIN PAGE ==== */
+.login-container {
+  background: white;
+  width: 350px;
+  margin: 100px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.login-container input {
+  display: block;
+  width: 90%;
+  padding: 10px;
+  margin: 10px auto;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.login-container input:focus {
+  outline: 2px solid #007bff;
+  border-color: #007bff;
+}
+
+.login-container button {
+  width: 95%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.login-container button:hover {
+  background-color: #0056b3;
+}
+
+#error-msg {
+  color: red;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* ==== DASHBOARD CONTAINER ==== */
+.dashboard-container {
+  width: 80%;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* ==== NAVIGATION BUTTON (KANAN ATAS) ==== */
+.nav-right {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.nav-right button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-right button:hover {
+  background-color: #0056b3;
+}
+
+/* ==== FORM TAMBAH BARANG ==== */
+.form-barang {
+  margin-bottom: 20px;
+}
+
+.form-barang input {
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form-barang input:focus {
+  outline: 2px solid #007bff;
+  border-color: #007bff;
+}
+
+.form-barang button {
+  padding: 8px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.form-barang button:hover {
+  background-color: #0056b3;
+}
+
+/* ==== TABLE ==== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+}
+
+td {
+  background-color: #fff;
+}
+
+tr:nth-child(even) td {
+  background-color: #f2f6ff;
+}
+
+/* ==== TOMBOL-TOMBOL ==== */
+button {
+  transition: all 0.3s ease;
+}
+
+/* Tombol logout */
+.logout-btn {
+  background-color: #dc3545;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+.logout-btn:hover {
+  background-color: #a71d2a;
+}
+
+/* Tombol hapus data (barang/admin) */
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.delete-btn:hover {
+  background-color: #a71d2a;
+}
+
+/* Tombol navigasi bawah */
+.button-group {
+  margin-top: 20px;
+}
+
+.button-group button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.button-group button:hover {
+  background-color: #0056b3;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  .dashboard-container {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .login-container {
+    width: 300px;
+    padding: 20px;
+  }
+
+  table th, table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .nav-right {
+    justify-content: center;
+  }
+}
+
+/* ==== RESPONSIVE UNTUK MOBILE (LAYAR KECIL < 600px) ==== */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+
+  .login-container {
+    width: 90%;
+    margin: 50px auto;
+    padding: 20px;
+  }
+
+  .dashboard-container {
+    width: 95%;
+    padding: 10px;
+    margin: 10px auto;
+  }
+
+  .form-barang {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form-barang input, 
+  .form-barang button {
+    width: 90%;
+    margin-bottom: 8px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .nav-right {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+  }
+
+  .logout-btn {
+    width: 90%;
+  }
+}
